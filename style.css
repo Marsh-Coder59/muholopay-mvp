@@ -1,0 +1,104 @@
+body {
+    margin: 0;
+    font-family: "Inter", sans-serif;
+    background: #f4f6f9;
+}
+
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: #0a0f1e;
+    color: white;
+}
+
+.hero-features {
+    margin: 20px auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+.hero-features div {
+    background: #11182e;
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: 1px solid #1e2333;
+}
+
+.waitlist-box {
+    margin-top: 30px;
+    display: inline-flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 320px;
+}
+
+.waitlist-box input,
+.waitlist-box select,
+.waitlist-box textarea {
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+}
+
+.waitlist-box button {
+    padding: 12px;
+    background: #4f7eff;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.preview {
+    text-align: center;
+    padding: 40px 10px;
+}
+
+.dashboard-img {
+    max-width: 85%;
+    margin-top: 20px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+}
+
+/* Admin Dashboard */
+
+.centered-box {
+    width: 300px;
+    margin: 60px auto;
+    text-align: center;
+}
+
+.stats {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    width: 180px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+table {
+    width: 95%;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+
+table th, table td {
+    padding: 10px;
+    background: white;
+    border-bottom: 1px solid #ddd;
+}
+
+.hidden { display: none; }
+.error { color: red; }
