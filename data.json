@@ -1,0 +1,13 @@
+{
+  "admin": {
+    "email": "tonymuholo20@gmail.com",
+    "password": "Admin123"
+  },
+  "waiting_list": [],
+  "analytics": {
+    "total_visits": 0,
+    "total_signups": 0,
+    "countries": {},
+    "traffic_sources": {}
+  }
+}
