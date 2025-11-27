@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MuholoPay Admin</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<div id="loginBox" class="centered-box">
+    <h2>Admin Login</h2>
+    <input type="email" id="adminEmail" placeholder="Email">
+    <input type="password" id="adminPassword" placeholder="Password">
+    <button id="loginBtn">Login</button>
+    <p id="loginError" class="error hidden">Invalid login details</p>
+</div>
+
+<div id="dashboard" class="hidden">
+    <h1>Admin Dashboard</h1>
+
+    <div class="stats">
+        <div class="card">
+            <h3>Total Users</h3>
+            <p id="totalUsers">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Top Countries</h3>
+            <p id="countries">Loading...</p>
+        </div>
+
+        <div class="card">
+            <h3>Feature Interest</h3>
+            <p id="interests">Loading...</p>
+        </div>
+
+        <div class="card">
+            <h3>Devices</h3>
+            <p id="devices">Loading...</p>
+        </div>
+    </div>
+
+    <h2>Waitlist Entries</h2>
+    <table id="usersTable">
+        <thead>
+            <tr>
+                <th>Email</th>
+                <th>Interest</th>
+                <th>Feedback</th>
+                <th>Country</th>
+                <th>Device</th>
+                <th>Date</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+</div>
+
+<script type="module" src="admin.js"></script>
+</body>
+</html>
